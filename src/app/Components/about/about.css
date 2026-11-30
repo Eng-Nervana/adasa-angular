@@ -1,0 +1,40 @@
+.hero-desc {
+  max-width: 580px;
+}
+
+.stat-card {
+  background-color: #161618;
+}
+
+.stat-card:hover {
+  border-color: rgba(255, 193, 7, 0.5) !important;
+}
+.value-line {
+  width: 4px;
+  height: 28px;
+}
+
+.value-card {
+  background-color: #161618;
+}
+
+.value-card:hover {
+  border-color: rgba(255, 193, 7, 0.5) !important;
+}
+
+.cta-banner {
+  background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+}
+
+.cta-desc {
+  max-width: 540px;
+}
+
+.cta-outline-btn {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background-color: transparent;
+}
+
+.cta-outline-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}

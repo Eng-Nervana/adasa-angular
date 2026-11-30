@@ -1,0 +1,37 @@
+.error-code {
+  font-size: 110px;
+  color: #ea580c;
+}
+
+.face-circle {
+  width: 64px;
+  height: 64px;
+  background-color: rgba(234, 88, 12, 0.14);
+  border: 1px solid rgba(234, 88, 12, 0.35);
+  color: #f97316;
+ top: -60px;
+}
+
+.error-desc {
+  max-width: 420px;
+}
+
+.error-primary-btn {
+  background-color: #ea580c;
+  border-color: #ea580c;
+}
+
+.error-primary-btn:hover {
+  background-color: #c2410c;
+  border-color: #c2410c;
+}
+
+.error-secondary-btn {
+  background-color: #161618;
+  border: 1px solid rgba(108, 117, 125, 0.25);
+}
+
+.error-secondary-btn:hover {
+  background-color: #1f1f23;
+  border-color: rgba(108, 117, 125, 0.45);
+}

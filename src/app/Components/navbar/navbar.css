@@ -1,0 +1,23 @@
+.logo-box {
+  width: 44px;
+  height: 44px;
+  
+}
+
+.logo-sub {
+  font-size: 11px;
+}
+
+.links-box {
+  background-color: #161618;
+}
+
+
+
+.nav-link {
+  font-size: 14px;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+}

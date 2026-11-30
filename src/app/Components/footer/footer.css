@@ -1,0 +1,20 @@
+.brand-box {
+  width: 36px;
+  height: 36px;
+}
+
+.footer-about {
+  max-width: 280px;
+}
+
+.footer-bar {
+  width: 14px;
+  height: 3px;
+}
+
+.footer-icon {
+  width: 34px;
+  height: 34px;
+  background-color: #161618;
+  border: 1px solid rgba(108, 117, 125, 0.25);
+}

@@ -1,0 +1,36 @@
+<nav dir="rtl" class="navbar position-fixed top-0 start-0 end-0 mb-2 mynav navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary border-opacity-25 py-3 sticky-top">
+  <div class="container ">
+
+    <a href="#home" class="navbar-brand d-flex align-items-center gap-2 m-0 text-decoration-none">
+      <div class="logo-box d-flex align-items-center justify-content-center rounded-3 text-warning">
+        <i class="fa-solid fa-camera fs-4"></i>
+      </div>
+      <div class="d-flex flex-column">
+        <span class="fw-bold fs-5 text-white lh-1">عدسة</span>
+        <p class="m-0 mt-1 logo-sub">عالم التصوير الفوتوغرافي</p>
+      </div>
+    </a>
+
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#adasaNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="adasaNavbar">
+
+      <div class="mx-auto my-3 my-lg-0 p-1 rounded-pill border border-secondary border-opacity-25 links-box d-flex flex-column flex-lg-row align-items-center gap-1">
+        <a routerLink="/home" routerLinkActive="p-2 bg-warning " class="nav-link  rounded-pill px-4 py-2 text-white fw-semibold orange-bg">الرئيسية</a>
+        <a routerLink="/blog" routerLinkActive="p-2 bg-warning  text-white" class="nav-link  rounded-pill px-4 py-2 text-secondary">المدونة</a>
+        <a routerLink="/about" routerLinkActive="p-2 bg-warning  text-white" class="nav-link  rounded-pill px-4 py-2 text-secondary">من نحن</a>
+      </div>
+
+      <div class="d-flex align-items-center justify-content-center gap-3">
+        <button type="button" class="btn p-2 border-0 text-secondary">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <span routerLink="/blog" class="btn orange-bg rounded-pill px-4 py-2 text-white bg-warning fw-semibold border-0">ابدأ القراءة</span>
+      </div>
+
+    </div>
+
+  </div>
+</nav>

@@ -1,0 +1,78 @@
+.badge-box {
+  background-color: #161618;
+}
+
+.dot-sm {
+  width: 7px;
+  height: 7px;
+}
+
+.hero-desc {
+  max-width: 520px;
+}
+
+.stat-card {
+  background-color: #161618;
+}
+
+.category-card {
+  background-color: #161618;
+}
+
+.category-card:hover {
+  border-color: rgba(255, 193, 7, 0.5) !important;
+}
+
+.icon-box {
+  width: 42px;
+  height: 42px;
+  background-color: #1f1f23;
+}
+
+.latest-card {
+  background-color: #161618;
+}
+
+.latest-card:hover {
+  border-color: rgba(255, 193, 7, 0.5) !important;
+}
+
+.latest-img {
+  height: 190px;
+}
+
+.author-avatar {
+  width: 36px;
+  height: 36px;
+}
+
+.author-role {
+  font-size: 11px;
+}
+
+.arrow-btn {
+  width: 32px;
+  height: 32px;
+  background-color: rgba(255, 193, 7, 0.1);
+}
+
+
+.newsletter-box {
+  max-width: 760px;
+  background-color: #161618;
+}
+
+.mail-box {
+  width: 48px;
+  height: 48px;
+  background-color: rgba(255, 193, 7, 0.12);
+}
+
+.newsletter-form {
+  max-width: 480px;
+}
+
+.mini-avatar {
+  width: 24px;
+  height: 24px;
+}
